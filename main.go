@@ -2,7 +2,7 @@ package main
 
 import (
 	"github.com/gin-gonic/gin"
-	"routes/routes"
+	"github.com/ccoates14/go_jobs/routes"
 )
 
 func main() {
